@@ -1,0 +1,44 @@
+{
+  "expo": {
+    "name": "LoyaleCard",
+    "slug": "loyalecard",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "loyalecard",
+    "userInterfaceStyle": "light",
+    "description": "Loyalty rewards app to track customer points and profiles",
+    "icon": "./assets/images/icon.png",
+    "newArchEnabled": true,
+    "android": {
+      "package": "com.loyalecard.app",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/icon.png",
+        "backgroundColor": "#ffffff"
+      }
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.loyalecard.app"
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "single"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-font"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "updates": {
+      "enabled": false
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "f166a96b-988a-4221-b279-327b3e64d58e"
+      }
+    }
+  }
+}
