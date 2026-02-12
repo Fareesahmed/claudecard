@@ -1,5 +1,6 @@
 {
   "expo": {
+    "owner": "fareesaes-organization",
     "name": "LoyaleCard",
     "slug": "loyalecard",
     "version": "1.0.0",
@@ -37,7 +38,7 @@
     "extra": {
       "router": {},
       "eas": {
-        "projectId": "f166a96b-988a-4221-b279-327b3e64d58e"
+        "projectId": "f27ca087-8bf0-4382-a6de-6589778d08ba"
       }
     }
   }

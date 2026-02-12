@@ -12,7 +12,7 @@ type OnboardingSlide = {
   icon: any;
   title: string;
   description: string;
-  gradient: string[];
+  gradient: readonly [string, string, ...string[]];
 };
 
 const slides: OnboardingSlide[] = [
